@@ -1,0 +1,6 @@
+/_devcontainer/
+/.pio/
+/.github/
+.cache/
+/.vscode/
+/D10_DualBoot/
